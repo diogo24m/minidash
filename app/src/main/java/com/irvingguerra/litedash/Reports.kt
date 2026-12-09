@@ -423,7 +423,7 @@ private const val PHONE_REPORT_GAP_MS = 10_000L
  */
 private fun reportExtras(d: Dependencies): (maps: String) -> String {
     val before = listOf(d.phoneIfCreated()?.describe() ?: "Celular: sin vincular", projectionInfo(d), d.trip.describe())
-    val after = listOfNotNull(d.weather.describe(), d.tpmsIfCreated()?.describe(), d.wheel.describe(), d.cars.describe(), d.updates?.describe(), d.apps.describeOpenFailure())
+    val after = listOfNotNull(d.weather.describe(), d.tpmsIfCreated()?.describe(), d.spdIfCreated()?.describe(), d.wheel.describe(), d.cars.describe(), d.updates?.describe(), d.apps.describeOpenFailure())
     return { maps -> (before + maps + after).joinToString("\n") }
 }
 
@@ -467,6 +467,8 @@ private fun systemInfo(context: Context, pro: Boolean, layout: String, lights: S
         SystemSource.describe(context)?.let { append("\n").append(it) }
         CarBusProbe.describe(context)?.let { append("\n").append(it) }
         TopWayCanProbe.describe()?.let { append("\n").append(it) }
+        // La versión del servicio SPD y el perfil CAN, también sin comprobar: así se aprenden otras pantallas y autos.
+        SpdCar.describeScreen(context)?.let { append("\n").append(it) }
         // Apps de fábrica sin receptor ni servicio: lo que dejan ver, para aprender a hablarles.
         for (pkg in silent) append("\nSin control $pkg:").append(AppProbe.describe(context, pkg).ifEmpty { " nada legible" })
     }
