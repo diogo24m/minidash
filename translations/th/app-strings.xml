@@ -532,6 +532,7 @@
     <string name="module_notifications">การแจ้งเตือนของแอปอื่น</string>
     <string name="module_location">ตำแหน่ง</string>
     <string name="module_tpms">ยาง</string>
+    <string name="module_spd">กล่อง CAN ของเครื่องเสียง</string>
     <string name="tab_permissions">สิทธิ์</string>
     <string name="tab_updates">อัปเดต</string>
     <string name="tab_about">เกี่ยวกับ</string>

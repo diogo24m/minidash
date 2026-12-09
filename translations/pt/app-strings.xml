@@ -542,6 +542,7 @@
     <string name="module_notifications">Notificações de outros apps</string>
     <string name="module_location">Localização</string>
     <string name="module_tpms">Pneus</string>
+    <string name="module_spd">Caixa CAN da tela</string>
     <string name="tab_permissions">Permissões</string>
     <string name="tab_updates">Atualizações</string>
     <string name="tab_about">Sobre</string>

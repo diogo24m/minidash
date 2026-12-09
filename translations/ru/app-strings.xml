@@ -550,6 +550,7 @@
     <string name="module_notifications">Уведомления других приложений</string>
     <string name="module_location">Местоположение</string>
     <string name="module_tpms">Шины</string>
+    <string name="module_spd">CAN-бокс магнитолы</string>
     <string name="tab_permissions">Разрешения</string>
     <string name="tab_updates">Обновления</string>
     <string name="tab_about">О программе</string>

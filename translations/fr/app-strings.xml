@@ -539,6 +539,7 @@
     <string name="module_notifications">Notifications des autres applis</string>
     <string name="module_location">Position</string>
     <string name="module_tpms">Pneus</string>
+    <string name="module_spd">Boîtier CAN de l\'écran</string>
     <string name="tab_permissions">Autorisations</string>
     <string name="tab_updates">Mises à jour</string>
     <string name="tile_car_help">Votre voiture en 3D ; faites-la tourner du doigt et touchez pour l\'agrandir</string>

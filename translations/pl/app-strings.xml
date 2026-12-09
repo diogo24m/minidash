@@ -550,6 +550,7 @@
     <string name="module_notifications">Powiadomienia innych aplikacji</string>
     <string name="module_location">Lokalizacja</string>
     <string name="module_tpms">Opony</string>
+    <string name="module_spd">CAN-box radia</string>
     <string name="tab_permissions">Uprawnienia</string>
     <string name="tab_updates">Aktualizacje</string>
     <string name="tab_about">O aplikacji</string>

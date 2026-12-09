@@ -535,6 +535,7 @@
     <string name="module_notifications">他のアプリの通知</string>
     <string name="module_location">位置情報</string>
     <string name="module_tpms">タイヤ</string>
+    <string name="module_spd">ヘッドユニットの CAN ボックス</string>
     <string name="tab_permissions">権限</string>
     <string name="tab_updates">アップデート</string>
     <string name="tab_about">情報</string>

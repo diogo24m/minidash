@@ -540,6 +540,7 @@
     <string name="module_notifications">Benachrichtigungen anderer Apps</string>
     <string name="module_location">Standort</string>
     <string name="module_tpms">Reifen</string>
+    <string name="module_spd">CAN-Box des Displays</string>
     <string name="tab_permissions">Berechtigungen</string>
     <string name="tab_updates">Updates</string>
     <string name="tab_about">Info</string>

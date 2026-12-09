@@ -540,6 +540,7 @@
     <string name="module_notifications">Diğer uygulamaların bildirimleri</string>
     <string name="module_location">Konum</string>
     <string name="module_tpms">Lastikler</string>
+    <string name="module_spd">Cihazın CAN kutusu</string>
     <string name="tab_permissions">İzinler</string>
     <string name="tab_updates">Güncellemeler</string>
     <string name="tab_about">Hakkında</string>

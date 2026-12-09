@@ -540,6 +540,7 @@
     <string name="module_notifications">Meldingen van andere apps</string>
     <string name="module_location">Locatie</string>
     <string name="module_tpms">Banden</string>
+    <string name="module_spd">CAN-box van de autoradio</string>
     <string name="tab_permissions">Rechten</string>
     <string name="tab_updates">Updates</string>
     <string name="tab_about">Over</string>

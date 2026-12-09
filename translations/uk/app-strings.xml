@@ -550,6 +550,7 @@
     <string name="module_notifications">Сповіщення інших застосунків</string>
     <string name="module_location">Місцезнаходження</string>
     <string name="module_tpms">Шини</string>
+    <string name="module_spd">CAN-бокс магнітоли</string>
     <string name="tab_permissions">Дозволи</string>
     <string name="tab_updates">Оновлення</string>
     <string name="tab_about">Про програму</string>

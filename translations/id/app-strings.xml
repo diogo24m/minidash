@@ -535,6 +535,7 @@
     <string name="module_notifications">Notifikasi aplikasi lain</string>
     <string name="module_location">Lokasi</string>
     <string name="module_tpms">Ban</string>
+    <string name="module_spd">Kotak CAN layar</string>
     <string name="tab_permissions">Izin</string>
     <string name="tab_updates">Pembaruan</string>
     <string name="tab_about">Tentang</string>

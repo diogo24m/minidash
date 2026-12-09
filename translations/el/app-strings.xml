@@ -540,6 +540,7 @@
     <string name="module_notifications">Ειδοποιήσεις άλλων εφαρμογών</string>
     <string name="module_location">Τοποθεσία</string>
     <string name="module_tpms">Ελαστικά</string>
+    <string name="module_spd">Κουτί CAN της οθόνης</string>
     <string name="tab_permissions">Άδειες</string>
     <string name="tab_updates">Ενημερώσεις</string>
     <string name="tab_about">Σχετικά</string>

@@ -535,6 +535,7 @@
     <string name="module_notifications">다른 앱의 알림</string>
     <string name="module_location">위치</string>
     <string name="module_tpms">타이어</string>
+    <string name="module_spd">헤드 유닛 CAN 박스</string>
     <string name="tab_permissions">권한</string>
     <string name="tab_updates">업데이트</string>
     <string name="tab_about">정보</string>

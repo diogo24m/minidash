@@ -545,6 +545,7 @@
     <string name="module_notifications">Notificările altor aplicații</string>
     <string name="module_location">Locație</string>
     <string name="module_tpms">Anvelope</string>
+    <string name="module_spd">Cutia CAN a unității</string>
     <string name="tab_permissions">Permisiuni</string>
     <string name="tab_updates">Actualizări</string>
     <string name="tab_about">Despre</string>

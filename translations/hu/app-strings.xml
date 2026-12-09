@@ -540,6 +540,7 @@
     <string name="module_notifications">Más alkalmazások értesítései</string>
     <string name="module_location">Helyzet</string>
     <string name="module_tpms">Gumik</string>
+    <string name="module_spd">Fejegység CAN-doboza</string>
     <string name="tab_permissions">Engedélyek</string>
     <string name="tab_updates">Frissítések</string>
     <string name="tab_about">Névjegy</string>

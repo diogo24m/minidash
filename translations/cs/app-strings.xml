@@ -550,6 +550,7 @@
     <string name="module_notifications">Oznámení jiných aplikací</string>
     <string name="module_location">Poloha</string>
     <string name="module_tpms">Pneumatiky</string>
+    <string name="module_spd">CAN box displeje</string>
     <string name="tab_permissions">Oprávnění</string>
     <string name="tab_updates">Aktualizace</string>
     <string name="tab_about">O aplikaci</string>

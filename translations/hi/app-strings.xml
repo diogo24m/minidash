@@ -537,6 +537,7 @@
     <string name="module_notifications">दूसरे ऐप्स के नोटिफ़िकेशन</string>
     <string name="module_location">लोकेशन</string>
     <string name="module_tpms">टायर</string>
+    <string name="module_spd">स्क्रीन का CAN बॉक्स</string>
     <string name="tab_permissions">अनुमतियाँ</string>
     <string name="tab_updates">अपडेट</string>
     <string name="tab_about">जानकारी</string>

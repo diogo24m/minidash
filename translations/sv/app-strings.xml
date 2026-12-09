@@ -540,6 +540,7 @@
     <string name="module_notifications">Andra appars aviseringar</string>
     <string name="module_location">Plats</string>
     <string name="module_tpms">Däck</string>
+    <string name="module_spd">Bilstereons CAN-box</string>
     <string name="tab_permissions">Behörigheter</string>
     <string name="tab_updates">Uppdateringar</string>
     <string name="tab_about">Om</string>

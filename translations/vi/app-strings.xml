@@ -535,6 +535,7 @@
     <string name="module_notifications">Thông báo của ứng dụng khác</string>
     <string name="module_location">Vị trí</string>
     <string name="module_tpms">Lốp</string>
+    <string name="module_spd">Hộp CAN của đầu máy</string>
     <string name="tab_permissions">Quyền</string>
     <string name="tab_updates">Cập nhật</string>
     <string name="tab_about">Giới thiệu</string>
